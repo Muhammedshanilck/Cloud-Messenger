@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1028594948849",
+    "project_id": "cloud-messenger-333cb",
+    "storage_bucket": "cloud-messenger-333cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028594948849:android:9763bb5dfb9214058f2750",
+        "android_client_info": {
+          "package_name": "com.example.cloudmessager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGitAVHfxVjgQI7jbJYJJYAphd1hA-wMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028594948849:android:c51e6672fa5065e18f2750",
+        "android_client_info": {
+          "package_name": "com.shanil.cloudmessenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGitAVHfxVjgQI7jbJYJJYAphd1hA-wMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
